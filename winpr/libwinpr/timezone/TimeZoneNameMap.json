@@ -50,6 +50,13 @@
 			"Iana": "Etc/GMT+9"
 		},
 		{
+			"Id": "British Columbia Standard Time",
+			"StandardName": "British Columbia Standard Time",
+			"DisplayName": "(UTC-07:00) Pacific Time (British Columbia)",
+			"DaylightName": "British Columbia Daylight Time",
+			"Iana": ""
+		},
+		{
 			"Id": "Pacific Standard Time (Mexico)",
 			"StandardName": "Pacific Standard Time (Mexico)",
 			"DisplayName": "(UTC-08:00) Baja California",
@@ -69,6 +76,13 @@
 			"DisplayName": "(UTC-08:00) Pacific Time (US & Canada)",
 			"DaylightName": "Pacific Daylight Time",
 			"Iana": "America/Los_Angeles"
+		},
+		{
+			"Id": "Alberta Standard Time",
+			"StandardName": "Alberta Standard Time",
+			"DisplayName": "(UTC-06:00) Mountain Time (Alberta)",
+			"DaylightName": "Alberta Daylight Time",
+			"Iana": ""
 		},
 		{
 			"Id": "US Mountain Standard Time",
@@ -97,6 +111,13 @@
 			"DisplayName": "(UTC-07:00) Yukon",
 			"DaylightName": "Yukon Daylight Time",
 			"Iana": "America/Whitehorse"
+		},
+		{
+			"Id": "Manitoba Standard Time",
+			"StandardName": "Manitoba Standard Time",
+			"DisplayName": "(UTC-05:00) Manitoba",
+			"DaylightName": "Manitoba Daylight Time",
+			"Iana": ""
 		},
 		{
 			"Id": "Central America Standard Time",
@@ -330,6 +351,13 @@
 			"Iana": "Etc/UTC"
 		},
 		{
+			"Id": "Morocco Standard Time",
+			"StandardName": "Morocco Standard Time",
+			"DisplayName": "(UTC+00:00) Casablanca",
+			"DaylightName": "Morocco Daylight Time",
+			"Iana": "Africa/Casablanca"
+		},
+		{
 			"Id": "GMT Standard Time",
 			"StandardName": "GMT Standard Time",
 			"DisplayName": "(UTC+00:00) Dublin, Edinburgh, Lisbon, London",
@@ -349,13 +377,6 @@
 			"DisplayName": "(UTC+00:00) Sao Tome",
 			"DaylightName": "Sao Tome Daylight Time",
 			"Iana": "Africa/Sao_Tome"
-		},
-		{
-			"Id": "Morocco Standard Time",
-			"StandardName": "Morocco Standard Time",
-			"DisplayName": "(UTC+01:00) Casablanca",
-			"DaylightName": "Morocco Daylight Time",
-			"Iana": "Africa/Casablanca"
 		},
 		{
 			"Id": "W. Europe Standard Time",
