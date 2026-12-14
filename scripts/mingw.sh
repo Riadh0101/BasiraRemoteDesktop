@@ -85,7 +85,16 @@ function do_clone {
       git submodule update --init --recursive
     )
   else
-    git clone --depth 1 --shallow-submodules --recurse-submodules -b $version $url $dir
+    # retry: a remote host can fail for a moment (e.g. HTTP 502)
+    for attempt in 1 2 3; do
+      if git clone --depth 1 --shallow-submodules --recurse-submodules -b $version $url $dir; then
+        return 0
+      fi
+      rm -rf "$dir"
+      echo "clone of $url failed (attempt $attempt of 3)"
+      sleep 15
+    done
+    exit 128
   fi
 }
 
@@ -152,7 +161,7 @@ if [ $CLONE -ne 0 ]; then
   do_clone release-3.2.4 https://github.com/libsdl-org/SDL_image.git SDL_image
   do_clone release-3.2.2 https://github.com/libsdl-org/SDL_ttf.git SDL_ttf
   do_clone v2.0.3 https://github.com/mstorsjo/fdk-aac.git fdk-aac
-  do_clone v1.6 https://gitlab.xiph.org/xiph/opus.git opus
+  do_clone v1.6 https://github.com/xiph/opus.git opus
   do_download https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/ libressl-4.2.1.tar.gz 6d5c2f58583588ea791f4c8645004071d00dfa554a5bf788a006ca1eb5abd70b libressl
 fi
 
