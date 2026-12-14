@@ -37,34 +37,37 @@ const WINDOWS_TZID_ENTRY WindowsZones[] = {
 	{ "Pacific/Pitcairn", "UTC-08" },                        // PN
 	{ "Etc/GMT+8", "UTC-08" },                               // ZZ
 	{ "America/Los_Angeles", "Pacific Standard Time" },      // 001
-	{ "America/Vancouver", "Pacific Standard Time" },        // CA
 	{ "America/Los_Angeles", "Pacific Standard Time" },      // US
 	{ "America/Phoenix", "US Mountain Standard Time" },      // 001
 	{ "America/Creston America/Dawson_Creek America/Fort_Nelson",
-	  "US Mountain Standard Time" },                                                       // CA
-	{ "America/Hermosillo", "US Mountain Standard Time" },                                 // MX
-	{ "America/Phoenix", "US Mountain Standard Time" },                                    // US
-	{ "Etc/GMT+7", "US Mountain Standard Time" },                                          // ZZ
-	{ "America/Mazatlan", "Mountain Standard Time (Mexico)" },                             // 001
-	{ "America/Mazatlan", "Mountain Standard Time (Mexico)" },                             // MX
-	{ "America/Denver", "Mountain Standard Time" },                                        // 001
-	{ "America/Edmonton America/Cambridge_Bay America/Inuvik", "Mountain Standard Time" }, // CA
-	{ "America/Ciudad_Juarez", "Mountain Standard Time" },                                 // MX
-	{ "America/Denver America/Boise", "Mountain Standard Time" },                          // US
-	{ "America/Whitehorse", "Yukon Standard Time" },                                       // 001
-	{ "America/Whitehorse America/Dawson", "Yukon Standard Time" },                        // CA
-	{ "America/Guatemala", "Central America Standard Time" },                              // 001
-	{ "America/Belize", "Central America Standard Time" },                                 // BZ
-	{ "America/Costa_Rica", "Central America Standard Time" },                             // CR
-	{ "Pacific/Galapagos", "Central America Standard Time" },                              // EC
-	{ "America/Guatemala", "Central America Standard Time" },                              // GT
-	{ "America/Tegucigalpa", "Central America Standard Time" },                            // HN
-	{ "America/Managua", "Central America Standard Time" },                                // NI
-	{ "America/El_Salvador", "Central America Standard Time" },                            // SV
-	{ "Etc/GMT+6", "Central America Standard Time" },                                      // ZZ
-	{ "America/Chicago", "Central Standard Time" },                                        // 001
-	{ "America/Winnipeg America/Rankin_Inlet America/Resolute", "Central Standard Time" }, // CA
-	{ "America/Matamoros America/Ojinaga", "Central Standard Time" },                      // MX
+	  "US Mountain Standard Time" },                                      // CA
+	{ "America/Hermosillo", "US Mountain Standard Time" },                // MX
+	{ "America/Phoenix", "US Mountain Standard Time" },                   // US
+	{ "Etc/GMT+7", "US Mountain Standard Time" },                         // ZZ
+	{ "America/Mazatlan", "Mountain Standard Time (Mexico)" },            // 001
+	{ "America/Mazatlan", "Mountain Standard Time (Mexico)" },            // MX
+	{ "America/Denver", "Mountain Standard Time" },                       // 001
+	{ "America/Cambridge_Bay", "Mountain Standard Time" },                // CA
+	{ "America/Ciudad_Juarez", "Mountain Standard Time" },                // MX
+	{ "America/Denver America/Boise", "Mountain Standard Time" },         // US
+	{ "America/Vancouver", "British Columbia Standard Time" },            // 001
+	{ "America/Vancouver", "British Columbia Standard Time" },            // CA
+	{ "America/Whitehorse", "Yukon Standard Time" },                      // 001
+	{ "America/Whitehorse America/Dawson", "Yukon Standard Time" },       // CA
+	{ "America/Edmonton", "Alberta Standard Time" },                      // 001
+	{ "America/Edmonton America/Inuvik", "Alberta Standard Time" },       // CA
+	{ "America/Guatemala", "Central America Standard Time" },             // 001
+	{ "America/Belize", "Central America Standard Time" },                // BZ
+	{ "America/Costa_Rica", "Central America Standard Time" },            // CR
+	{ "Pacific/Galapagos", "Central America Standard Time" },             // EC
+	{ "America/Guatemala", "Central America Standard Time" },             // GT
+	{ "America/Tegucigalpa", "Central America Standard Time" },           // HN
+	{ "America/Managua", "Central America Standard Time" },               // NI
+	{ "America/El_Salvador", "Central America Standard Time" },           // SV
+	{ "Etc/GMT+6", "Central America Standard Time" },                     // ZZ
+	{ "America/Chicago", "Central Standard Time" },                       // 001
+	{ "America/Rankin_Inlet America/Resolute", "Central Standard Time" }, // CA
+	{ "America/Matamoros America/Ojinaga", "Central Standard Time" },     // MX
 	{ "America/Chicago America/Indiana/Knox America/Indiana/Tell_City America/Menominee "
 	  "America/North_Dakota/Beulah America/North_Dakota/Center America/North_Dakota/New_Salem",
 	  "Central Standard Time" },                                 // US
@@ -76,6 +79,8 @@ const WINDOWS_TZID_ENTRY WindowsZones[] = {
 	  "Central Standard Time (Mexico)" },                                       // MX
 	{ "America/Regina", "Canada Central Standard Time" },                       // 001
 	{ "America/Regina America/Swift_Current", "Canada Central Standard Time" }, // CA
+	{ "America/Winnipeg", "Manitoba Standard Time" },                           // 001
+	{ "America/Winnipeg", "Manitoba Standard Time" },                           // CA
 	{ "America/Bogota", "SA Pacific Standard Time" },                           // 001
 	{ "America/Rio_Branco America/Eirunepe", "SA Pacific Standard Time" },      // BR
 	{ "America/Coral_Harbour", "SA Pacific Standard Time" },                    // CA
