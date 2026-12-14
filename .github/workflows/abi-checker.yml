@@ -6,7 +6,7 @@ on:
       API_BASE_REF:
         description: 'Base revision for ABI compatibility check'
         required: true
-        default: '3.6.0'
+        default: '3.32.1'
   pull_request:
     branches: [ master, stable* ]
   schedule:
@@ -29,7 +29,7 @@ jobs:
           ref: ${{steps.pr.outputs.merge_commit_sha}}
 
       - name: "Fetch upstream FreeRDP release tags"
-        run: git fetch --no-tags https://github.com/FreeRDP/FreeRDP.git 'refs/tags/3.*:refs/tags/3.*'
+        run: git fetch --no-tags https://github.com/FreeRDP/FreeRDP.git 'refs/tags/3.32.1:refs/tags/3.32.1'
 
       - name: "Prepare environment"
         run: |
@@ -48,13 +48,13 @@ jobs:
           cp scripts/abi-diff.sh abi-checker/
           echo "GITHUB_BASE_REF=$GITHUB_BASE_REF"
           echo "GITHUB_HEAD_REF=$GITHUB_HEAD_REF"
-          echo "API_BASE_REF=${{ inputs.API_BASE_REF || '3.6.0' }}"
+          echo "API_BASE_REF=${{ inputs.API_BASE_REF || '3.32.1' }}"
           echo "HEAD=$(git rev-parse HEAD)"
           echo "remotes=$(git remote -v)"
 
       - name: "Run ABI check..."
         env:
-          BASE_REF: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'workflow_dispatch' && inputs.API_BASE_REF || '3.6.0' }}
+          BASE_REF: ${{ github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'pull_request' && github.event.pull_request.base.sha || github.event_name == 'workflow_dispatch' && inputs.API_BASE_REF || '3.32.1' }}
         run: |
           echo "BASE_REF=$BASE_REF"
           ./abi-checker/abi-diff.sh $BASE_REF
