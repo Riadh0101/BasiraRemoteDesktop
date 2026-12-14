@@ -27,7 +27,7 @@ if [ $# -ne 0 ]; then
 fi
 
 if [ ! -n "$REST_ARGS" ]; then
-  CMAKE_FILES=$(find ${SRC_PATH} -name "*.cmake" -o -name "CMakeLists.txt")
+  CMAKE_FILES=$(find ${SRC_PATH} -path "${SRC_PATH}/client/Android" -prune -o \( -name "*.cmake" -o -name "CMakeLists.txt" \) -print)
   CMAKE_CI_FILES=$(find ${SRC_PATH}/ci -name "*.txt")
 fi
 
