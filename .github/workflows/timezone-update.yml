@@ -26,7 +26,10 @@ jobs:
     - name: Configure CMake
       run: cmake -G"Visual Studio 18 2026" -Bbuild -Swinpr\libwinpr\timezone\utils
     - name: Restore dependencies
-      run: dotnet restore build\tzextract.sln
+      run: |
+        $sln = Get-ChildItem build -File -Filter 'tzextract.sln*' | Select-Object -First 1
+        if (-not $sln) { Get-ChildItem build; throw 'no tzextract solution file generated' }
+        dotnet restore $sln.FullName
     - name: Build & Install CMake
       run: cmake --build build --config Release
     - name: Update timezones
@@ -34,7 +37,6 @@ jobs:
     - name: Format code
       run: |
         clang-format -i --style=file:.clang-format winpr/libwinpr/timezone/WindowsZones.c
-        clang-format -i --style=file:.clang-format winpr/libwinpr/timezone/TimeZoneNameMap.c
         clang-format -i --style=file:.clang-format winpr/libwinpr/timezone/TimeZoneNameMap_static.h
         clang-format -i --style=file:.clang-format winpr/libwinpr/timezone/TimeZoneNameMap.json
     - name: Create Pull Request
@@ -56,6 +58,4 @@ jobs:
             [1]: https://github.com/peter-evans/create-pull-request
           labels: |
             automated pr
-          assignees: akallabeth
-          reviewers: akallabeth
           draft: false
